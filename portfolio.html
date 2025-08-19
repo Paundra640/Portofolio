@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio · AKIRA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Orbitron:wght@700;800&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-grid bg-ornaments">
+  <div id="header"></div>
+
+
+<section class="section">
+  <div class="container">
+    <h2>Portfolio</h2>
+    <p class="lead">Saya adalah seorang Website Developer dengan passion pada teknologi modern dan desain estetik.
+Menggabungkan inspirasi dari nuansa futuristik Jepang dengan sentuhan budaya Bali, saya menciptakan website yang clean, cepat, responsif, dan berkarakter.</p>
+    <div class="panel skillset">
+      <h3>Skillset</h3>
+      <ul>
+        <li>Frontend: HTML, CSS, JavaScript, React, TailwindCSS</li>
+        <li>Backend: PHP, MySQL, Node.js (basic)</li>
+        <li>Tools: Git, Figma, VS Code</li>
+        <li>Other: UI/UX, Branding, WordPress Development</li>
+      </ul>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <h3>E-Ulangan SMK PGRI 1 Gianyar</h3>
+        <p>Sistem ulangan online dengan role guru & siswa, fitur soal acak, monitoring hasil, dan output nilai ke Excel.</p>
+        <div class="meta">Stack: PHP, MySQL, Bootstrap</div>
+      </article>
+      <article class="card">
+        <h3>BaliBag Creations Website</h3>
+        <p>Website company profile untuk usaha percetakan, menampilkan katalog produk & pemesanan.</p>
+        <div class="meta">Stack: WordPress, Elementor</div>
+      </article>
+      <article class="card">
+        <h3>Tournament Bracket Generator</h3>
+        <p>Aplikasi web gratis untuk membuat bracket turnamen Mobile Legends dengan sistem eliminasi.</p>
+        <div class="meta">Stack: React, Tailwind, Firebase</div>
+      </article>
+      <article class="card">
+        <h3>Portfolio Website – AKIRA</h3>
+        <p>Website pribadi dengan gaya futuristic Japan x Bali fusion untuk menampilkan karya, profil, dan kontak.</p>
+        <div class="meta">Stack: React, TailwindCSS</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+  <div id="footer"></div>
+
+  <script>
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header').innerHTML = data;
+      });
+
+    fetch('footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer').innerHTML = data;
+      });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
